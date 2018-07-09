@@ -1,6 +1,6 @@
 Welcome to the mle-core-dpp wiki!
 
-This wiki provides user and developer documentation for the Magic Lantern Studio Digital Playprint libraries. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
+This wiki provides user and developer documentation for the Magic Lantern Studio Digital Playprint libraries and tools. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
 Legacy documentation can still be found on the SourceForge wiki at:
 
