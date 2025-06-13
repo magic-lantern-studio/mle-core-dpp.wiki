@@ -2,11 +2,16 @@ The Magic Lantern Digital Playprint Libraries and tools may be built using Visua
 
 These instructions build the Core Digital Playprint libraries for the Magic Lantern Studio SDK and tools.
 
+## Table of Contents
+  * [Dependencies](#dependencies)
+  * [Visual Studio Build Instructions](#visual-studio-build-instructions)
+    * [Digital Playprint Libraries for Mastering](#digital-playprint-libraries-for-mastering)
+
 # Dependencies
 
 The following dependencies are required to build these libraries:
 
-[Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
+  * [Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
 
 # Visual Studio Build Instructions
 
