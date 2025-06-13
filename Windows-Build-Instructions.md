@@ -6,7 +6,7 @@ These instructions build the Core Digital Playprint libraries for the Magic Lant
   * [Dependencies](#dependencies)
   * [Visual Studio Build Instructions](#visual-studio-build-instructions)
     * [Digital Playprint Libraries for Mastering](#digital-playprint-libraries-for-mastering)
-  * [MSBuild Build Instructions](#msbuild_build-instructions)
+  * [MSBuild Build Instructions](#msbuild-build-instructions)
 
 # Dependencies
 
