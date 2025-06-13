@@ -6,6 +6,7 @@ These instructions build the Core Digital Playprint libraries for the Magic Lant
   * [Dependencies](#dependencies)
   * [Visual Studio Build Instructions](#visual-studio-build-instructions)
     * [Digital Playprint Libraries for Mastering](#digital-playprint-libraries-for-mastering)
+  * [MSBuild Build Instructions](#msbuild_build-instructions)
 
 # Dependencies
 
@@ -29,15 +30,15 @@ The library components that are built (using **DPPAccess** project) for the Magi
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DPPBase.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Release) 
-_**DPPBased.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Debug) 
-_**DPPType.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Type library, Magic Lantern Studio (Release) 
-_**DPPTyped.lib**_ | _"$MLE_HOME\lib64\tools"_ |DPP Type library, Magic Lantern Studio (Debug) 
-_**DPPModel.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Release) 
-_**DPPModeld.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Debug) 
-_**DPP.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Release) This library contains the DPPBase.lib, DPPType.lib, DPPModel.lib Release libraries 
-_**DPPd.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Debug) This library contains the DPPBased.lib, DPPTyped.lib, DPPModeld.lib Debug libraries
+_**DPPBase.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Release) 
+_**DPPBased.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Debug) 
+_**DPPType.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP Type library, Magic Lantern Studio (Release) 
+_**DPPTyped.lib**_ | _"$MLE_ROOT\lib64\tools"_ |DPP Type library, Magic Lantern Studio (Debug) 
+_**DPPModel.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Release) 
+_**DPPModeld.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Debug) 
+_**DPP.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Release) This library contains the DPPBase.lib, DPPType.lib, DPPModel.lib Release libraries 
+_**DPPd.lib**_ | _"$MLE_ROOT\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Debug) This library contains the DPPBased.lib, DPPTyped.lib, DPPModeld.lib Debug libraries
 
-## MSBuild Build Instructions
+# MSBuild Build Instructions
 
 TBD
