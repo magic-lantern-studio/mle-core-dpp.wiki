@@ -2,6 +2,7 @@ Three installer project are available for generating MSI packages for the Window
 
 * **dpp_wix_package**: WIX project used to build Digital Playprint MSI packages for Release and Debug library artifacts
 * **master_wix_package**: WIX project used to build Digital Playprint MSI package for Release and Debug mastering tools
+* **playprint_wix_package**: WIX project used to build Digital Playprint MSI package for Release and Debug runtime artifacts
 
 # WIX Project for MSI Packages
 
@@ -53,22 +54,22 @@ TBD
 
 ***
 
-## Build runtime Release Package
+## Build playprint Release Package
 
 Select the **Release** configuration in Visual Studio 2022 DppPlayprint Solution. Build the package by right-clicking on the _playprint_wix_package_ Visual Studio 2022 project and selecting **Build**. The playprint Release library will be built and the artifacts will be placed into the MSI package.
 
 The Release ***playprint_wix_package.msi** file will be found in the _%MLE_HOME%\DigitalPlayprint\runtime\win32\build\msvc17\playprint_wix_package\bin\x64\Release\en-US_ directory.
 
-### Install runtime Release Package
+### Install playprint Release Package
 
 TBD
 
-## Build runtime Debug Package
+## Build playprint Debug Package
 
 Select the **Debug** configuration in Visual Studio 2022 DppPlayprint Solution. Build the package by right-clicking on the _playprint_wix_package_ Visual Studio 2022 project and selecting **Build**. The playprint Debug library will be built and the artifacts will be placed into the MSI package.
 
 The Debug ***playprint_wix_package.msi** file will be found in the _%MLE_HOME%\DigitalPlayprint\runtime\win32\build\msvc17\playprint_wix_package\bin\x64\Debug\en-US_ directory.
 
-### Install runtime Debug Package
+### Install playprint Debug Package
 
 TBD
