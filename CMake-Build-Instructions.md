@@ -1,5 +1,12 @@
 This page describes how to build the Digital Playprint libraries and tools.
 
+## Table of Contents
+* [libdpp CMake Instructions](#libdpp-cmake-instructions)
+  * [Run CMake](#run-cmake)
+    * [Eclipse IDE Support](#eclipse-ide-support)
+  * [Build libdpp](#build-libdpp)
+  * [Install libdpp](#install-libdpp)
+
 # libdpp CMake Instructions
 
 The _**libdpp**_ Magic Lantern Digital Playprint Library may now be built using CMake.
@@ -19,7 +26,7 @@ cmake -Hlinux -Bdpp_release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMA
 >[!Note]
 > To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**. You may also wish to use a -B <path-to-build> that is more informative (i.e. -Bdpp_debug).
 
-## Eclipse IDE Support
+### Eclipse IDE Support
 
 Project files for the Eclipse IDE can be generated using cmake. Replace the above -G option with **-G "Eclipse CDT4 - Unix Makefiles"**. For example
 
