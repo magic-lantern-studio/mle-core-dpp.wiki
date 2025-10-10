@@ -6,6 +6,12 @@ This page describes how to build the Digital Playprint libraries and tools.
     * [Eclipse IDE Support](#eclipse-ide-support)
   * [Build libdpp](#build-libdpp)
   * [Install libdpp](#install-libdpp)
+* [libplayprint CMake Instructions](#libplayprint-cmake-instructions)
+  * [Run CMake](#run-cmake-1)
+    * [Eclipse IDE Support](#eclipse-ide-support-1)
+  * [Build libplayprint](#build-libplayprint)
+  * [Install libplayprint](#install-libplayprint)
+* [Resources](#resources)
 
 # libdpp CMake Instructions
 
