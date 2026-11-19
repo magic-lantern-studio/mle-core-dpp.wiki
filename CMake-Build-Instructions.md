@@ -13,6 +13,10 @@ This page describes how to build the Digital Playprint libraries and tools.
   * [Install libplayprint](#install-libplayprint)
 * [Resources](#resources)
 
+# Dependencies
+
+* CMake version 3.10 or greater
+
 # libdpp CMake Instructions
 
 The _**libdpp**_ Magic Lantern Digital Playprint Library may now be built using CMake.
