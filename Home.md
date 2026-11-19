@@ -4,6 +4,18 @@ This wiki provides user and developer documentation for the Magic Lantern Digita
 
 Additional Magic Lantern Studio Organization documentation can be found on the [web site](https://magic-lantern-studio.github.io).
 
+# Build Status
+
+Actions CI for Ubuntu 24.04 LTS:
+<a href="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/continuous-integration-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
+</a>
+
+Actions CI for Visual Studio 2022:
+<a href="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/continuous-integration-windows-msvc17.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Windows build">
+</a>
+
 # Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
