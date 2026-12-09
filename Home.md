@@ -14,6 +14,13 @@ CI for Visual Studio 2022:
   <img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Windows build">
 </a>
 
+# Unit Tests
+
+Unit tests for Ubuntu 24.04 LTS:
+<a href="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/unit-tests-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 unit tests">
+</a>
+
 # Documentation
 
 To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation). More information about the Digital Playprint can be found on the [Digital Playprint page](https://github.com/magic-lantern-studio/mle-documentation/wiki/Digital-Playprint).
