@@ -21,6 +21,8 @@ Unit tests for Ubuntu 24.04 LTS:
   <img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 unit tests">
 </a>
 
+See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
+
 # Documentation
 
 To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation). More information about the Digital Playprint can be found on the [Digital Playprint page](https://github.com/magic-lantern-studio/mle-documentation/wiki/Digital-Playprint).
