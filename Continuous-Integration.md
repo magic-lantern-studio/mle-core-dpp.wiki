@@ -21,13 +21,11 @@ Runs on every push to `master`, and can also be started manually. It builds the 
 
 Workflow: [continuous-integration-windows-msvc17.yml](https://github.com/magic-lantern-studio/mle-core-dpp/blob/master/.github/workflows/continuous-integration-windows-msvc17.yml)
 
-Runs on every push to `master`, and can also be started manually. It builds the Release x64 configuration:
+Runs on every push to `master`, and can also be started manually. It builds the Release and Debug x64 configurations:
 
-1. It downloads the latest `mle-core-dwp-windows-Release` artifact into `%MLE_ROOT%`.
+1. It downloads the latest `mle-core-dwp-windows-<type>` artifact into `%MLE_ROOT%`. It contains the mle-core-dwp, mle-core-math and mle-core-util libraries and headers.
 2. It builds `DppAccess.sln`, `DppRuntime.sln` and `DPPMaster.sln` (the libraries and the mastering tools) with msbuild. gendpp embeds Python 3.12.
-3. It uploads `%MLE_ROOT%` as the artifact `mle-core-dpp-windows-Release`.
-
-The unit tests are not run on Windows.
+3. It uploads `%MLE_ROOT%` as the artifact `mle-core-dpp-windows-<type>`.
 
 ## Unit Tests (Ubuntu 24.04)
 
@@ -40,6 +38,21 @@ Runs after a successful Ubuntu build, and can also be started manually. For Rele
 1. It downloads the `mle-core-dpp-ubuntu-24.04-<type>` artifact of the build that started it (of the newest build, when started manually).
 2. It builds the tests in `DigitalPlayprint/test/linux/libDPP-test` with CMake.
 3. It runs them with `ctest`.
+
+## Unit Tests (Windows 11)
+
+<a href="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/unit-tests-windows-11.yml"><img src="https://github.com/magic-lantern-studio/mle-core-dpp/actions/workflows/unit-tests-windows-11.yml/badge.svg" alt="Unit Tests (Windows 11)"></a>
+
+Workflow: [unit-tests-windows-11.yml](https://github.com/magic-lantern-studio/mle-core-dpp/blob/master/.github/workflows/unit-tests-windows-11.yml)
+
+Runs after a successful Windows build, and can also be started manually. For Release and Debug, on `windows-11-arm` and on `windows-2022`:
+
+1. It sets up Python 3.12.
+2. It downloads the `mle-core-dpp-windows-<type>` artifact of the build that started it (of the newest build, when started manually).
+3. It builds the tests in `DigitalPlayprint/test/win32/libDPP-test` with CMake.
+4. It runs them with `ctest`.
+
+See [Windows Unit Tests](Windows-Unit-Tests).
 
 ## Sanitizers (Ubuntu 24.04)
 
