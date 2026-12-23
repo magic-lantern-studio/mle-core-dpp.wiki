@@ -68,7 +68,7 @@ From the directory of the repository, with `MLE_ROOT` set and Python on the `PAT
 > ctest --test-dir build/libDPP-test -C Debug --output-on-failure -j4
 ~~~~
 
-Use `Release` in place of `Debug` for the Release libraries. Both can use the same build directory. The build directory must be on the same drive as the sources, because libdwp does not open a path such as "_C:\dir\file.dwp_", and so the tests give it paths without the drive letter.
+Use `Release` in place of `Debug` for the Release libraries. Both can use the same build directory.
 
 A successful run takes less than a minute and ends with:
 ~~~~
